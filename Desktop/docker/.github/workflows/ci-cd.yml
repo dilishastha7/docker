@@ -19,5 +19,5 @@ jobs:
 
       - run: |
           docker build -t my-app:${{ github.sha }} .
-          docker tag my-app:${{ github.sha }} your-username/my-app .
-          docker push your-username/my-app
+          docker tag my-app:${{ github.sha }} your-username/my-app:${{ github.sha }}
+          docker push your-username/my-app:${{ github.sha }}
